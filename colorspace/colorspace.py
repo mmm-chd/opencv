@@ -3,6 +3,7 @@ import os
 import cv2
 
 img = cv2.imread(os.path.join('data', 'bear.jpeg'))
+assert img is not None, "gambar gagal dimuat"
 
 img_gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
 img_rgb = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)

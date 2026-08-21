@@ -3,6 +3,7 @@ import os
 import cv2
 
 img = cv2.imread(os.path.join('data', 'bear.jpeg'))
+assert img is not None, "gambar gagal dimuat"
 
 k_size = 25
 img_blur = cv2.blur(img, (k_size, k_size))
